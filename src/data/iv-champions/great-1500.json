@@ -1,0 +1,2887 @@
+{
+	"league": 1500,
+	"data": "2026-12-24 17:14:30",
+	"results": [
+		{
+			"speciesId": "ursaluna_shadow",
+			"moveset": [
+				"SCRATCH",
+				"SWIFT",
+				"FIRE_PUNCH"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "15/13/2",
+				"level": 14,
+				"cp": 1499,
+				"statProductRank": 1051,
+				"atk": 129,
+				"def": 97,
+				"hp": 139,
+				"win": 38.12,
+				"score": 478.2,
+				"roles": {
+					"leads": 35.9,
+					"closers": 27.9,
+					"switches": 57.6,
+					"chargers": 64.5,
+					"attackers": 4.6
+				}
+			},
+			"candidate": {
+				"ivs": "15/13/2",
+				"level": 14,
+				"cp": 1499,
+				"statProductRank": 1051,
+				"atk": 129,
+				"def": 97,
+				"hp": 139,
+				"win": 38.12,
+				"score": 478.2,
+				"roles": {
+					"leads": 35.9,
+					"closers": 27.9,
+					"switches": 57.6,
+					"chargers": 64.5,
+					"attackers": 4.6
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/15",
+				"level": 14.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 123.6,
+				"def": 99.2,
+				"hp": 148,
+				"win": 35.41,
+				"score": 479.4,
+				"roles": {
+					"leads": 31.2,
+					"closers": 32.5,
+					"switches": 50.1,
+					"chargers": 58.8,
+					"attackers": 4.5
+				}
+			},
+			"gain": 2.7,
+			"error": 0.39,
+			"confirmed": true
+		},
+		{
+			"speciesId": "talonflame",
+			"moveset": [
+				"INCINERATE",
+				"FLY",
+				"FLAME_CHARGE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "4/2/12",
+				"level": 26.5,
+				"cp": 1500,
+				"statProductRank": 399,
+				"atk": 123.8,
+				"def": 108,
+				"hp": 136,
+				"win": 40.79,
+				"score": 437.5,
+				"roles": {
+					"leads": 41.2,
+					"closers": 37.7,
+					"switches": 54.9,
+					"chargers": 54.9,
+					"attackers": 15.3
+				}
+			},
+			"candidate": {
+				"ivs": "4/2/12",
+				"level": 26.5,
+				"cp": 1500,
+				"statProductRank": 399,
+				"atk": 123.8,
+				"def": 108,
+				"hp": 136,
+				"win": 40.79,
+				"score": 437.5,
+				"roles": {
+					"leads": 41.2,
+					"closers": 37.7,
+					"switches": 54.9,
+					"chargers": 54.9,
+					"attackers": 15.3
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/13/15",
+				"level": 26,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 119.9,
+				"def": 114.4,
+				"hp": 136,
+				"win": 38.68,
+				"score": 435.7,
+				"roles": {
+					"leads": 39.9,
+					"closers": 38,
+					"switches": 51.2,
+					"chargers": 51.2,
+					"attackers": 13
+				}
+			},
+			"gain": 2.11,
+			"error": 0.25,
+			"confirmed": true
+		},
+		{
+			"speciesId": "corsola_galarian",
+			"moveset": [
+				"ASTONISH",
+				"NIGHT_SHADE",
+				"POWER_GEM"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "6/15/10",
+				"level": 47,
+				"cp": 1498,
+				"statProductRank": 244,
+				"atk": 100.7,
+				"def": 162.6,
+				"hp": 136,
+				"win": 52.82,
+				"score": 546.7,
+				"roles": {
+					"leads": 60.4,
+					"closers": 53.4,
+					"switches": 67.5,
+					"chargers": 77.1,
+					"attackers": 5.7
+				}
+			},
+			"candidate": {
+				"ivs": "6/15/10",
+				"level": 47,
+				"cp": 1498,
+				"statProductRank": 244,
+				"atk": 100.7,
+				"def": 162.6,
+				"hp": 136,
+				"win": 52.82,
+				"score": 546.7,
+				"roles": {
+					"leads": 60.4,
+					"closers": 53.4,
+					"switches": 67.5,
+					"chargers": 77.1,
+					"attackers": 5.7
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/15",
+				"level": 50,
+				"cp": 1498,
+				"statProductRank": 1,
+				"atk": 97.5,
+				"def": 165.5,
+				"hp": 142,
+				"win": 51.24,
+				"score": 548.7,
+				"roles": {
+					"leads": 53.4,
+					"closers": 57.4,
+					"switches": 65.7,
+					"chargers": 70.9,
+					"attackers": 8.8
+				}
+			},
+			"gain": 1.58,
+			"error": 0.33,
+			"confirmed": true
+		},
+		{
+			"speciesId": "mimikyu",
+			"moveset": [
+				"SHADOW_CLAW",
+				"SHADOW_SNEAK",
+				"PLAY_ROUGH"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "9/15/13",
+				"level": 24.5,
+				"cp": 1500,
+				"statProductRank": 162,
+				"atk": 123,
+				"def": 141.5,
+				"hp": 105,
+				"win": 67.75,
+				"score": 608.9,
+				"roles": {
+					"leads": 74.8,
+					"closers": 72.1,
+					"switches": 84.6,
+					"chargers": 91.5,
+					"attackers": 15.8
+				}
+			},
+			"candidate": {
+				"ivs": "9/15/13",
+				"level": 24.5,
+				"cp": 1500,
+				"statProductRank": 162,
+				"atk": 123,
+				"def": 141.5,
+				"hp": 105,
+				"win": 67.75,
+				"score": 608.9,
+				"roles": {
+					"leads": 74.8,
+					"closers": 72.1,
+					"switches": 84.6,
+					"chargers": 91.5,
+					"attackers": 15.8
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/14/15",
+				"level": 25.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 120.1,
+				"def": 143.7,
+				"hp": 108,
+				"win": 66.34,
+				"score": 606.3,
+				"roles": {
+					"leads": 72.9,
+					"closers": 69,
+					"switches": 82.8,
+					"chargers": 90.2,
+					"attackers": 16.8
+				}
+			},
+			"gain": 1.41,
+			"error": 0.19,
+			"confirmed": true
+		},
+		{
+			"speciesId": "stunfisk",
+			"moveset": [
+				"THUNDER_SHOCK",
+				"MUD_BOMB",
+				"DISCHARGE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "3/5/15",
+				"level": 27,
+				"cp": 1500,
+				"statProductRank": 116,
+				"atk": 102,
+				"def": 122.2,
+				"hp": 177,
+				"win": 53.85,
+				"score": 541.4,
+				"roles": {
+					"leads": 53.9,
+					"closers": 51.3,
+					"switches": 72.3,
+					"chargers": 75.7,
+					"attackers": 16
+				}
+			},
+			"candidate": {
+				"ivs": "3/5/15",
+				"level": 27,
+				"cp": 1500,
+				"statProductRank": 116,
+				"atk": 102,
+				"def": 122.2,
+				"hp": 177,
+				"win": 53.85,
+				"score": 541.4,
+				"roles": {
+					"leads": 53.9,
+					"closers": 51.3,
+					"switches": 72.3,
+					"chargers": 75.7,
+					"attackers": 16
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/12/15",
+				"level": 27,
+				"cp": 1498,
+				"statProductRank": 1,
+				"atk": 100,
+				"def": 127,
+				"hp": 177,
+				"win": 52.84,
+				"score": 543.6,
+				"roles": {
+					"leads": 53.1,
+					"closers": 51.8,
+					"switches": 69.6,
+					"chargers": 75.3,
+					"attackers": 14.4
+				}
+			},
+			"gain": 1.02,
+			"error": 0.23,
+			"confirmed": true
+		},
+		{
+			"speciesId": "thievul",
+			"moveset": [
+				"SUCKER_PUNCH",
+				"NIGHT_SLASH",
+				"ICY_WIND"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/12/14",
+				"level": 27,
+				"cp": 1499,
+				"statProductRank": 2,
+				"atk": 119.4,
+				"def": 122.2,
+				"hp": 129,
+				"win": 49.52,
+				"score": 530.2,
+				"roles": {
+					"leads": 56.2,
+					"closers": 52.3,
+					"switches": 56.9,
+					"chargers": 71.5,
+					"attackers": 10.7
+				}
+			},
+			"candidate": {
+				"ivs": "0/12/14",
+				"level": 27,
+				"cp": 1499,
+				"statProductRank": 2,
+				"atk": 119.4,
+				"def": 122.2,
+				"hp": 129,
+				"win": 49.52,
+				"score": 530.2,
+				"roles": {
+					"leads": 56.2,
+					"closers": 52.3,
+					"switches": 56.9,
+					"chargers": 71.5,
+					"attackers": 10.7
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/11",
+				"level": 27,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 119.4,
+				"def": 124.3,
+				"hp": 127,
+				"win": 48.54,
+				"score": 528.5,
+				"roles": {
+					"leads": 54.8,
+					"closers": 51.7,
+					"switches": 56.2,
+					"chargers": 70.6,
+					"attackers": 9.5
+				}
+			},
+			"gain": 0.97,
+			"error": 0.13,
+			"confirmed": true
+		},
+		{
+			"speciesId": "quagsire_shadow",
+			"moveset": [
+				"MUD_SHOT",
+				"AQUA_TAIL",
+				"STONE_EDGE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "1/15/11",
+				"level": 29,
+				"cp": 1499,
+				"statProductRank": 3,
+				"atk": 110.1,
+				"def": 113.7,
+				"hp": 163,
+				"win": 54.56,
+				"score": 535.1,
+				"roles": {
+					"leads": 54.9,
+					"closers": 54.9,
+					"switches": 74.2,
+					"chargers": 80.8,
+					"attackers": 8
+				}
+			},
+			"candidate": {
+				"ivs": "1/15/11",
+				"level": 29,
+				"cp": 1499,
+				"statProductRank": 3,
+				"atk": 110.1,
+				"def": 113.7,
+				"hp": 163,
+				"win": 54.56,
+				"score": 535.1,
+				"roles": {
+					"leads": 54.9,
+					"closers": 54.9,
+					"switches": 74.2,
+					"chargers": 80.8,
+					"attackers": 8
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/14",
+				"level": 29,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 109.3,
+				"def": 113.7,
+				"hp": 165,
+				"win": 53.71,
+				"score": 534.7,
+				"roles": {
+					"leads": 53.8,
+					"closers": 53.8,
+					"switches": 72.8,
+					"chargers": 80.1,
+					"attackers": 8.1
+				}
+			},
+			"gain": 0.85,
+			"error": 0.2,
+			"confirmed": true
+		},
+		{
+			"speciesId": "annihilape_shadow",
+			"moveset": [
+				"LOW_KICK",
+				"RAGE_FIST",
+				"ICE_PUNCH"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "3/3/14",
+				"level": 17.5,
+				"cp": 1499,
+				"statProductRank": 128,
+				"atk": 124.6,
+				"def": 101.1,
+				"hp": 143,
+				"win": 47.24,
+				"score": 525.8,
+				"roles": {
+					"leads": 52,
+					"closers": 40.5,
+					"switches": 57.1,
+					"chargers": 66.5,
+					"attackers": 20.1
+				}
+			},
+			"candidate": {
+				"ivs": "3/3/14",
+				"level": 17.5,
+				"cp": 1499,
+				"statProductRank": 128,
+				"atk": 124.6,
+				"def": 101.1,
+				"hp": 143,
+				"win": 47.24,
+				"score": 525.8,
+				"roles": {
+					"leads": 52,
+					"closers": 40.5,
+					"switches": 57.1,
+					"chargers": 66.5,
+					"attackers": 20.1
+				}
+			},
+			"statProduct1": {
+				"ivs": "2/15/15",
+				"level": 17,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 122.3,
+				"def": 106.3,
+				"hp": 141,
+				"win": 46.41,
+				"score": 523.9,
+				"roles": {
+					"leads": 46.2,
+					"closers": 41,
+					"switches": 55.6,
+					"chargers": 69.3,
+					"attackers": 19.9
+				}
+			},
+			"gain": 0.83,
+			"error": 0.16,
+			"confirmed": true
+		},
+		{
+			"speciesId": "furret",
+			"moveset": [
+				"SUCKER_PUNCH",
+				"SWIFT",
+				"BRICK_BREAK"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/15",
+				"level": 36,
+				"cp": 1499,
+				"statProductRank": 2,
+				"atk": 113.6,
+				"def": 106.7,
+				"hp": 163,
+				"win": 39.06,
+				"score": 509.4,
+				"roles": {
+					"leads": 40,
+					"closers": 27.3,
+					"switches": 57.4,
+					"chargers": 65.8,
+					"attackers": 4.8
+				}
+			},
+			"candidate": {
+				"ivs": "0/14/15",
+				"level": 36,
+				"cp": 1499,
+				"statProductRank": 2,
+				"atk": 113.6,
+				"def": 106.7,
+				"hp": 163,
+				"win": 39.06,
+				"score": 509.4,
+				"roles": {
+					"leads": 40,
+					"closers": 27.3,
+					"switches": 57.4,
+					"chargers": 65.8,
+					"attackers": 4.8
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/15/14",
+				"level": 35.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 113.9,
+				"def": 107,
+				"hp": 162,
+				"win": 38.25,
+				"score": 507.2,
+				"roles": {
+					"leads": 39,
+					"closers": 27.6,
+					"switches": 56.1,
+					"chargers": 63.7,
+					"attackers": 4.8
+				}
+			},
+			"gain": 0.81,
+			"error": 0.14,
+			"confirmed": true
+		},
+		{
+			"speciesId": "cramorant",
+			"moveset": [
+				"PECK",
+				"SURF",
+				"FLY"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/15",
+				"level": 26.5,
+				"cp": 1492,
+				"statProductRank": 6,
+				"atk": 119,
+				"def": 122.4,
+				"hp": 128,
+				"win": 52.02,
+				"score": 527.6,
+				"roles": {
+					"leads": 58,
+					"closers": 50.3,
+					"switches": 65.9,
+					"chargers": 70.3,
+					"attackers": 15.5
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/15",
+				"level": 26.5,
+				"cp": 1492,
+				"statProductRank": 6,
+				"atk": 119,
+				"def": 122.4,
+				"hp": 128,
+				"win": 52.02,
+				"score": 527.6,
+				"roles": {
+					"leads": 58,
+					"closers": 50.3,
+					"switches": 65.9,
+					"chargers": 70.3,
+					"attackers": 15.5
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/11",
+				"level": 27,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 120.1,
+				"def": 122.9,
+				"hp": 127,
+				"win": 51.33,
+				"score": 528.6,
+				"roles": {
+					"leads": 56,
+					"closers": 51.6,
+					"switches": 63.7,
+					"chargers": 68.6,
+					"attackers": 16.8
+				}
+			},
+			"gain": 0.69,
+			"error": 0.23,
+			"confirmed": true
+		},
+		{
+			"speciesId": "guzzlord",
+			"moveset": [
+				"DRAGON_TAIL",
+				"BRUTAL_SWING",
+				"SLUDGE_BOMB"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 3375,
+			"champion": {
+				"ivs": "2/9/13",
+				"level": 20,
+				"cp": 1499,
+				"statProductRank": 66,
+				"atk": 113.5,
+				"def": 64.5,
+				"hp": 270,
+				"win": 54.46,
+				"score": 542.7,
+				"roles": {
+					"leads": 64.4,
+					"closers": 47.7,
+					"switches": 71.3,
+					"chargers": 75.9,
+					"attackers": 13.1
+				}
+			},
+			"candidate": {
+				"ivs": "2/9/13",
+				"level": 20,
+				"cp": 1499,
+				"statProductRank": 66,
+				"atk": 113.5,
+				"def": 64.5,
+				"hp": 270,
+				"win": 54.46,
+				"score": 542.7,
+				"roles": {
+					"leads": 64.4,
+					"closers": 47.7,
+					"switches": 71.3,
+					"chargers": 75.9,
+					"attackers": 13.1
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/15/15",
+				"level": 19.5,
+				"cp": 1497,
+				"statProductRank": 1,
+				"atk": 111.5,
+				"def": 67.2,
+				"hp": 268,
+				"win": 53.83,
+				"score": 542,
+				"roles": {
+					"leads": 64.2,
+					"closers": 46.4,
+					"switches": 70.1,
+					"chargers": 76.1,
+					"attackers": 12.4
+				}
+			},
+			"gain": 0.64,
+			"error": 0.15,
+			"confirmed": true
+		},
+		{
+			"speciesId": "electrode_hisuian",
+			"moveset": [
+				"THUNDER_SHOCK",
+				"WILD_CHARGE",
+				"ENERGY_BALL"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/8/15",
+				"level": 27,
+				"cp": 1499,
+				"statProductRank": 4,
+				"atk": 122.2,
+				"def": 127.7,
+				"hp": 118,
+				"win": 57.24,
+				"score": 529.4,
+				"roles": {
+					"leads": 54.2,
+					"closers": 72.7,
+					"switches": 68.4,
+					"chargers": 75,
+					"attackers": 15.9
+				}
+			},
+			"candidate": {
+				"ivs": "0/8/15",
+				"level": 27,
+				"cp": 1499,
+				"statProductRank": 4,
+				"atk": 122.2,
+				"def": 127.7,
+				"hp": 118,
+				"win": 57.24,
+				"score": 529.4,
+				"roles": {
+					"leads": 54.2,
+					"closers": 72.7,
+					"switches": 68.4,
+					"chargers": 75,
+					"attackers": 15.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/14/14",
+				"level": 26.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 121.7,
+				"def": 130.7,
+				"hp": 116,
+				"win": 56.62,
+				"score": 528.4,
+				"roles": {
+					"leads": 55.1,
+					"closers": 70,
+					"switches": 69.2,
+					"chargers": 74.2,
+					"attackers": 14.6
+				}
+			},
+			"gain": 0.62,
+			"error": 0.18,
+			"confirmed": true
+		},
+		{
+			"speciesId": "dunsparce",
+			"moveset": [
+				"ROLLOUT",
+				"DRILL_RUN",
+				"ROCK_SLIDE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "1/15/10",
+				"level": 39.5,
+				"cp": 1500,
+				"statProductRank": 8,
+				"atk": 103.9,
+				"def": 112.6,
+				"hp": 185,
+				"win": 38.37,
+				"score": 507.6,
+				"roles": {
+					"leads": 42.9,
+					"closers": 27,
+					"switches": 52,
+					"chargers": 64.9,
+					"attackers": 5
+				}
+			},
+			"candidate": {
+				"ivs": "1/15/10",
+				"level": 39.5,
+				"cp": 1500,
+				"statProductRank": 8,
+				"atk": 103.9,
+				"def": 112.6,
+				"hp": 185,
+				"win": 38.37,
+				"score": 507.6,
+				"roles": {
+					"leads": 42.9,
+					"closers": 27,
+					"switches": 52,
+					"chargers": 64.9,
+					"attackers": 5
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/12",
+				"level": 40,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 103.5,
+				"def": 112.2,
+				"hp": 187,
+				"win": 37.85,
+				"score": 507.6,
+				"roles": {
+					"leads": 42.8,
+					"closers": 25.6,
+					"switches": 51.5,
+					"chargers": 64.5,
+					"attackers": 4.9
+				}
+			},
+			"gain": 0.52,
+			"error": 0.11,
+			"confirmed": true
+		},
+		{
+			"speciesId": "clodsire",
+			"moveset": [
+				"POISON_STING",
+				"STONE_EDGE",
+				"EARTHQUAKE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/13/15",
+				"level": 30.5,
+				"cp": 1500,
+				"statProductRank": 2,
+				"atk": 93.3,
+				"def": 120.5,
+				"hp": 214,
+				"win": 62.83,
+				"score": 578.7,
+				"roles": {
+					"leads": 67.5,
+					"closers": 72.7,
+					"switches": 72.3,
+					"chargers": 79.3,
+					"attackers": 22.3
+				}
+			},
+			"candidate": {
+				"ivs": "0/13/15",
+				"level": 30.5,
+				"cp": 1500,
+				"statProductRank": 2,
+				"atk": 93.3,
+				"def": 120.5,
+				"hp": 214,
+				"win": 62.83,
+				"score": 578.7,
+				"roles": {
+					"leads": 67.5,
+					"closers": 72.7,
+					"switches": 72.3,
+					"chargers": 79.3,
+					"attackers": 22.3
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/13",
+				"level": 30.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 93.3,
+				"def": 121.2,
+				"hp": 213,
+				"win": 62.31,
+				"score": 576.5,
+				"roles": {
+					"leads": 67.7,
+					"closers": 72.7,
+					"switches": 72.3,
+					"chargers": 77,
+					"attackers": 21.8
+				}
+			},
+			"gain": 0.52,
+			"error": 0.09,
+			"confirmed": true
+		},
+		{
+			"speciesId": "clefable",
+			"moveset": [
+				"FAIRY_WIND",
+				"MYSTICAL_FIRE",
+				"MOONBLAST"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/12",
+				"level": 23.5,
+				"cp": 1499,
+				"statProductRank": 3,
+				"atk": 115.3,
+				"def": 114.6,
+				"hp": 147,
+				"win": 61.93,
+				"score": 573.4,
+				"roles": {
+					"leads": 66.9,
+					"closers": 56.6,
+					"switches": 78.7,
+					"chargers": 81.3,
+					"attackers": 26.2
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/12",
+				"level": 23.5,
+				"cp": 1499,
+				"statProductRank": 3,
+				"atk": 115.3,
+				"def": 114.6,
+				"hp": 147,
+				"win": 61.93,
+				"score": 573.4,
+				"roles": {
+					"leads": 66.9,
+					"closers": 56.6,
+					"switches": 78.7,
+					"chargers": 81.3,
+					"attackers": 26.2
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/13/15",
+				"level": 23.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 115.3,
+				"def": 113.3,
+				"hp": 149,
+				"win": 61.55,
+				"score": 573.6,
+				"roles": {
+					"leads": 66.7,
+					"closers": 56,
+					"switches": 78.3,
+					"chargers": 81.1,
+					"attackers": 25.5
+				}
+			},
+			"gain": 0.38,
+			"error": 0.09,
+			"confirmed": true
+		},
+		{
+			"speciesId": "jellicent",
+			"moveset": [
+				"HEX",
+				"SURF",
+				"SHADOW_BALL"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/8",
+				"level": 25,
+				"cp": 1500,
+				"statProductRank": 10,
+				"atk": 106.2,
+				"def": 128.2,
+				"hp": 155,
+				"win": 48.54,
+				"score": 514.9,
+				"roles": {
+					"leads": 44.6,
+					"closers": 56.7,
+					"switches": 60.4,
+					"chargers": 66.5,
+					"attackers": 14.6
+				}
+			},
+			"candidate": {
+				"ivs": "0/14/8",
+				"level": 25,
+				"cp": 1500,
+				"statProductRank": 10,
+				"atk": 106.2,
+				"def": 128.2,
+				"hp": 155,
+				"win": 48.54,
+				"score": 514.9,
+				"roles": {
+					"leads": 44.6,
+					"closers": 56.7,
+					"switches": 60.4,
+					"chargers": 66.5,
+					"attackers": 14.6
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/14/14",
+				"level": 24.5,
+				"cp": 1498,
+				"statProductRank": 1,
+				"atk": 105.8,
+				"def": 127,
+				"hp": 158,
+				"win": 48.21,
+				"score": 513.7,
+				"roles": {
+					"leads": 44.2,
+					"closers": 56.1,
+					"switches": 60.1,
+					"chargers": 66.3,
+					"attackers": 14.2
+				}
+			},
+			"gain": 0.33,
+			"error": 0.1,
+			"confirmed": true
+		},
+		{
+			"speciesId": "charjabug",
+			"moveset": [
+				"VOLT_SWITCH",
+				"X_SCISSOR",
+				"DISCHARGE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/14",
+				"level": 38.5,
+				"cp": 1496,
+				"statProductRank": 3,
+				"atk": 113.4,
+				"def": 136.8,
+				"hp": 127,
+				"win": 49.44,
+				"score": 525.5,
+				"roles": {
+					"leads": 54.5,
+					"closers": 52.4,
+					"switches": 66.7,
+					"chargers": 66.7,
+					"attackers": 6.9
+				}
+			},
+			"candidate": {
+				"ivs": "0/14/14",
+				"level": 38.5,
+				"cp": 1496,
+				"statProductRank": 3,
+				"atk": 113.4,
+				"def": 136.8,
+				"hp": 127,
+				"win": 49.44,
+				"score": 525.5,
+				"roles": {
+					"leads": 54.5,
+					"closers": 52.4,
+					"switches": 66.7,
+					"chargers": 66.7,
+					"attackers": 6.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/13/15",
+				"level": 38.5,
+				"cp": 1497,
+				"statProductRank": 1,
+				"atk": 113.4,
+				"def": 136,
+				"hp": 128,
+				"win": 49.18,
+				"score": 525.5,
+				"roles": {
+					"leads": 53.9,
+					"closers": 52.4,
+					"switches": 66.2,
+					"chargers": 66.2,
+					"attackers": 7.3
+				}
+			},
+			"gain": 0.25,
+			"error": 0.1,
+			"confirmed": true
+		},
+		{
+			"speciesId": "toxapex",
+			"moveset": [
+				"BITE",
+				"BRINE",
+				"SLUDGE_WAVE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/15",
+				"level": 40.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 90.4,
+				"def": 228.3,
+				"hp": 120,
+				"win": 48.07,
+				"score": 524.6,
+				"roles": {
+					"leads": 41.2,
+					"closers": 70,
+					"switches": 49.6,
+					"chargers": 61,
+					"attackers": 18.5
+				}
+			},
+			"candidate": {
+				"ivs": "3/14/10",
+				"level": 40,
+				"cp": 1500,
+				"statProductRank": 172,
+				"atk": 92.5,
+				"def": 226.8,
+				"hp": 116,
+				"win": 48.74,
+				"score": 523,
+				"roles": {
+					"leads": 42.7,
+					"closers": 68.5,
+					"switches": 53,
+					"chargers": 61.8,
+					"attackers": 17.7
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/15",
+				"level": 40.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 90.4,
+				"def": 228.3,
+				"hp": 120,
+				"win": 48.07,
+				"score": 524.6,
+				"roles": {
+					"leads": 41.2,
+					"closers": 70,
+					"switches": 49.6,
+					"chargers": 61,
+					"attackers": 18.5
+				}
+			},
+			"gain": 0.66,
+			"error": 0.36,
+			"confirmed": false
+		},
+		{
+			"speciesId": "fearow",
+			"moveset": [
+				"PECK",
+				"DRILL_PECK",
+				"DRILL_RUN"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/14",
+				"level": 28.5,
+				"cp": 1498,
+				"statProductRank": 1,
+				"atk": 129.8,
+				"def": 105.5,
+				"hp": 126,
+				"win": 41.33,
+				"score": 507.6,
+				"roles": {
+					"leads": 33.4,
+					"closers": 56.1,
+					"switches": 50.4,
+					"chargers": 62.6,
+					"attackers": 4.2
+				}
+			},
+			"candidate": {
+				"ivs": "0/9/15",
+				"level": 29,
+				"cp": 1497,
+				"statProductRank": 8,
+				"atk": 130.9,
+				"def": 102.2,
+				"hp": 128,
+				"win": 41.67,
+				"score": 509.9,
+				"roles": {
+					"leads": 33.6,
+					"closers": 56,
+					"switches": 50.6,
+					"chargers": 64.3,
+					"attackers": 3.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/14",
+				"level": 28.5,
+				"cp": 1498,
+				"statProductRank": 1,
+				"atk": 129.8,
+				"def": 105.5,
+				"hp": 126,
+				"win": 41.33,
+				"score": 507.6,
+				"roles": {
+					"leads": 33.4,
+					"closers": 56.1,
+					"switches": 50.4,
+					"chargers": 62.6,
+					"attackers": 4.2
+				}
+			},
+			"gain": 0.34,
+			"error": 0.2,
+			"confirmed": false
+		},
+		{
+			"speciesId": "hydreigon_shadow",
+			"moveset": [
+				"DRAGON_BREATH",
+				"BRUTAL_SWING",
+				"FLY"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/10",
+				"level": 15.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 134.6,
+				"def": 106.8,
+				"hp": 116,
+				"win": 50.71,
+				"score": 520.4,
+				"roles": {
+					"leads": 58,
+					"closers": 37,
+					"switches": 73.3,
+					"chargers": 75.8,
+					"attackers": 9.4
+				}
+			},
+			"candidate": {
+				"ivs": "0/4/8",
+				"level": 16,
+				"cp": 1498,
+				"statProductRank": 71,
+				"atk": 136.8,
+				"def": 102.6,
+				"hp": 117,
+				"win": 50.97,
+				"score": 518.8,
+				"roles": {
+					"leads": 60,
+					"closers": 37.3,
+					"switches": 73.6,
+					"chargers": 76.1,
+					"attackers": 7.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/10",
+				"level": 15.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 134.6,
+				"def": 106.8,
+				"hp": 116,
+				"win": 50.71,
+				"score": 520.4,
+				"roles": {
+					"leads": 58,
+					"closers": 37,
+					"switches": 73.3,
+					"chargers": 75.8,
+					"attackers": 9.4
+				}
+			},
+			"gain": 0.26,
+			"error": 0.16,
+			"confirmed": false
+		},
+		{
+			"speciesId": "tinkaton",
+			"moveset": [
+				"FAIRY_WIND",
+				"GIGATON_HAMMER",
+				"BULLDOZE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "1/14/14",
+				"level": 25.5,
+				"cp": 1497,
+				"statProductRank": 1,
+				"atk": 105.2,
+				"def": 141.7,
+				"hp": 143,
+				"win": 57.21,
+				"score": 557.8,
+				"roles": {
+					"leads": 56.9,
+					"closers": 64,
+					"switches": 65.7,
+					"chargers": 72.8,
+					"attackers": 26.6
+				}
+			},
+			"candidate": {
+				"ivs": "0/8/15",
+				"level": 26,
+				"cp": 1499,
+				"statProductRank": 6,
+				"atk": 105.6,
+				"def": 139,
+				"hp": 145,
+				"win": 57.46,
+				"score": 560.8,
+				"roles": {
+					"leads": 56.9,
+					"closers": 64,
+					"switches": 65.7,
+					"chargers": 73.8,
+					"attackers": 26.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/14/14",
+				"level": 25.5,
+				"cp": 1497,
+				"statProductRank": 1,
+				"atk": 105.2,
+				"def": 141.7,
+				"hp": 143,
+				"win": 57.21,
+				"score": 557.8,
+				"roles": {
+					"leads": 56.9,
+					"closers": 64,
+					"switches": 65.7,
+					"chargers": 72.8,
+					"attackers": 26.6
+				}
+			},
+			"gain": 0.24,
+			"error": 0.07,
+			"confirmed": false
+		},
+		{
+			"speciesId": "feraligatr",
+			"moveset": [
+				"SHADOW_CLAW",
+				"HYDRO_CANNON",
+				"ICE_BEAM"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/11/13",
+				"level": 20,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 122.5,
+				"def": 118.9,
+				"hp": 126,
+				"win": 48.47,
+				"score": 521,
+				"roles": {
+					"leads": 37.5,
+					"closers": 63,
+					"switches": 58.5,
+					"chargers": 72.9,
+					"attackers": 10.3
+				}
+			},
+			"candidate": {
+				"ivs": "0/14/10",
+				"level": 20,
+				"cp": 1499,
+				"statProductRank": 2,
+				"atk": 122.5,
+				"def": 120.7,
+				"hp": 124,
+				"win": 48.7,
+				"score": 522.7,
+				"roles": {
+					"leads": 39.4,
+					"closers": 64.5,
+					"switches": 59,
+					"chargers": 70.4,
+					"attackers": 10.3
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/11/13",
+				"level": 20,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 122.5,
+				"def": 118.9,
+				"hp": 126,
+				"win": 48.47,
+				"score": 521,
+				"roles": {
+					"leads": 37.5,
+					"closers": 63,
+					"switches": 58.5,
+					"chargers": 72.9,
+					"attackers": 10.3
+				}
+			},
+			"gain": 0.23,
+			"error": 0.21,
+			"confirmed": false
+		},
+		{
+			"speciesId": "jumpluff",
+			"moveset": [
+				"FAIRY_WIND",
+				"ENERGY_BALL",
+				"ACROBATICS"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/14",
+				"level": 43,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 95,
+				"def": 158.6,
+				"hp": 157,
+				"win": 59.08,
+				"score": 565.1,
+				"roles": {
+					"leads": 57.6,
+					"closers": 62,
+					"switches": 71.1,
+					"chargers": 78.7,
+					"attackers": 26
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/15",
+				"level": 42.5,
+				"cp": 1498,
+				"statProductRank": 2,
+				"atk": 94.7,
+				"def": 159,
+				"hp": 157,
+				"win": 59.16,
+				"score": 565.2,
+				"roles": {
+					"leads": 57.6,
+					"closers": 62.2,
+					"switches": 71.2,
+					"chargers": 78.8,
+					"attackers": 26
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/14",
+				"level": 43,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 95,
+				"def": 158.6,
+				"hp": 157,
+				"win": 59.08,
+				"score": 565.1,
+				"roles": {
+					"leads": 57.6,
+					"closers": 62,
+					"switches": 71.1,
+					"chargers": 78.7,
+					"attackers": 26
+				}
+			},
+			"gain": 0.09,
+			"error": 0.11,
+			"confirmed": false
+		},
+		{
+			"speciesId": "machamp_shadow",
+			"moveset": [
+				"KARATE_CHOP",
+				"CROSS_CHOP",
+				"ROCK_SLIDE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/11",
+				"level": 18.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 134.4,
+				"def": 99.4,
+				"hp": 125,
+				"win": 47.14,
+				"score": 504.4,
+				"roles": {
+					"leads": 43.5,
+					"closers": 48.2,
+					"switches": 55.5,
+					"chargers": 69.1,
+					"attackers": 19.3
+				}
+			},
+			"candidate": {
+				"ivs": "0/11/15",
+				"level": 18.5,
+				"cp": 1500,
+				"statProductRank": 2,
+				"atk": 134.4,
+				"def": 97.7,
+				"hp": 127,
+				"win": 47.22,
+				"score": 505.2,
+				"roles": {
+					"leads": 43.5,
+					"closers": 48.5,
+					"switches": 55.5,
+					"chargers": 69.1,
+					"attackers": 19.4
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/11",
+				"level": 18.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 134.4,
+				"def": 99.4,
+				"hp": 125,
+				"win": 47.14,
+				"score": 504.4,
+				"roles": {
+					"leads": 43.5,
+					"closers": 48.2,
+					"switches": 55.5,
+					"chargers": 69.1,
+					"attackers": 19.3
+				}
+			},
+			"gain": 0.08,
+			"error": 0.04,
+			"confirmed": false
+		},
+		{
+			"speciesId": "deoxys_defense",
+			"moveset": [
+				"LOW_KICK",
+				"PSYCHO_BOOST",
+				"THUNDERBOLT"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 216,
+			"champion": {
+				"ivs": "10/15/13",
+				"level": 24,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 100.8,
+				"def": 225.8,
+				"hp": 98,
+				"win": 44.19,
+				"score": 494.1,
+				"roles": {
+					"leads": 39.1,
+					"closers": 58.1,
+					"switches": 59.9,
+					"chargers": 58.9,
+					"attackers": 4.9
+				}
+			},
+			"candidate": {
+				"ivs": "14/12/13",
+				"level": 23.5,
+				"cp": 1500,
+				"statProductRank": 22,
+				"atk": 102.3,
+				"def": 221.5,
+				"hp": 97,
+				"win": 44.25,
+				"score": 494,
+				"roles": {
+					"leads": 40.2,
+					"closers": 56.3,
+					"switches": 59,
+					"chargers": 59.9,
+					"attackers": 5.7
+				}
+			},
+			"statProduct1": {
+				"ivs": "10/15/13",
+				"level": 24,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 100.8,
+				"def": 225.8,
+				"hp": 98,
+				"win": 44.19,
+				"score": 494.1,
+				"roles": {
+					"leads": 39.1,
+					"closers": 58.1,
+					"switches": 59.9,
+					"chargers": 58.9,
+					"attackers": 4.9
+				}
+			},
+			"gain": 0.06,
+			"error": 0.19,
+			"confirmed": false
+		},
+		{
+			"speciesId": "rillaboom",
+			"moveset": [
+				"SCRATCH",
+				"DRUM_BEATING",
+				"EARTH_POWER"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/12/13",
+				"level": 17,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 131.6,
+				"def": 99.1,
+				"hp": 131,
+				"win": 60.76,
+				"score": 566.5,
+				"roles": {
+					"leads": 63.1,
+					"closers": 59,
+					"switches": 79,
+					"chargers": 83.4,
+					"attackers": 19.3
+				}
+			},
+			"candidate": {
+				"ivs": "0/10/15",
+				"level": 17,
+				"cp": 1498,
+				"statProductRank": 2,
+				"atk": 131.6,
+				"def": 98,
+				"hp": 132,
+				"win": 60.8,
+				"score": 566.7,
+				"roles": {
+					"leads": 62.3,
+					"closers": 58.9,
+					"switches": 79.5,
+					"chargers": 83.9,
+					"attackers": 19.3
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/12/13",
+				"level": 17,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 131.6,
+				"def": 99.1,
+				"hp": 131,
+				"win": 60.76,
+				"score": 566.5,
+				"roles": {
+					"leads": 63.1,
+					"closers": 59,
+					"switches": 79,
+					"chargers": 83.4,
+					"attackers": 19.3
+				}
+			},
+			"gain": 0.04,
+			"error": 0.13,
+			"confirmed": false
+		},
+		{
+			"speciesId": "morpeko_full_belly",
+			"moveset": [
+				"THUNDER_SHOCK",
+				"AURA_WHEEL_ELECTRIC",
+				"PSYCHIC_FANGS"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "1/15/15",
+				"level": 29,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 138.8,
+				"def": 97.8,
+				"hp": 119,
+				"win": 51.06,
+				"score": 517.9,
+				"roles": {
+					"leads": 52.5,
+					"closers": 45.5,
+					"switches": 64.4,
+					"chargers": 71.4,
+					"attackers": 21.4
+				}
+			},
+			"candidate": {
+				"ivs": "1/15/9",
+				"level": 29.5,
+				"cp": 1498,
+				"statProductRank": 6,
+				"atk": 140,
+				"def": 98.7,
+				"hp": 116,
+				"win": 51.07,
+				"score": 518.4,
+				"roles": {
+					"leads": 53.6,
+					"closers": 46,
+					"switches": 64.3,
+					"chargers": 70.9,
+					"attackers": 20.5
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/15/15",
+				"level": 29,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 138.8,
+				"def": 97.8,
+				"hp": 119,
+				"win": 51.06,
+				"score": 517.9,
+				"roles": {
+					"leads": 52.5,
+					"closers": 45.5,
+					"switches": 64.4,
+					"chargers": 71.4,
+					"attackers": 21.4
+				}
+			},
+			"gain": 0.02,
+			"error": 0.13,
+			"confirmed": false
+		},
+		{
+			"speciesId": "malamar",
+			"moveset": [
+				"PSYWAVE",
+				"SUPER_POWER",
+				"FOUL_PLAY"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/9",
+				"level": 24.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 117,
+				"def": 119,
+				"hp": 138,
+				"win": 50.34,
+				"score": 505.9,
+				"roles": {
+					"leads": 54,
+					"closers": 48.9,
+					"switches": 69.6,
+					"chargers": 73.2,
+					"attackers": 5.9
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/9",
+				"level": 24.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 117,
+				"def": 119,
+				"hp": 138,
+				"win": 50.34,
+				"score": 505.9,
+				"roles": {
+					"leads": 54,
+					"closers": 48.9,
+					"switches": 69.6,
+					"chargers": 73.2,
+					"attackers": 5.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/9",
+				"level": 24.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 117,
+				"def": 119,
+				"hp": 138,
+				"win": 50.34,
+				"score": 505.9,
+				"roles": {
+					"leads": 54,
+					"closers": 48.9,
+					"switches": 69.6,
+					"chargers": 73.2,
+					"attackers": 5.9
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "corviknight",
+			"moveset": [
+				"SAND_ATTACK",
+				"AIR_CUTTER",
+				"IRON_HEAD"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/13/14",
+				"level": 23.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 105.6,
+				"def": 132.8,
+				"hp": 152,
+				"win": 52.53,
+				"score": 543.3,
+				"roles": {
+					"leads": 56.3,
+					"closers": 54.2,
+					"switches": 65.4,
+					"chargers": 73,
+					"attackers": 13.8
+				}
+			},
+			"candidate": {
+				"ivs": "0/13/14",
+				"level": 23.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 105.6,
+				"def": 132.8,
+				"hp": 152,
+				"win": 52.53,
+				"score": 543.3,
+				"roles": {
+					"leads": 56.3,
+					"closers": 54.2,
+					"switches": 65.4,
+					"chargers": 73,
+					"attackers": 13.8
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/13/14",
+				"level": 23.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 105.6,
+				"def": 132.8,
+				"hp": 152,
+				"win": 52.53,
+				"score": 543.3,
+				"roles": {
+					"leads": 56.3,
+					"closers": 54.2,
+					"switches": 65.4,
+					"chargers": 73,
+					"attackers": 13.8
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "lopunny",
+			"moveset": [
+				"LOW_KICK",
+				"TRIPLE_AXEL",
+				"THUNDER_PUNCH"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/14",
+				"level": 28,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 110.3,
+				"def": 147.7,
+				"hp": 125,
+				"win": 54.45,
+				"score": 561.4,
+				"roles": {
+					"leads": 59.2,
+					"closers": 51.2,
+					"switches": 73.9,
+					"chargers": 79.1,
+					"attackers": 8.8
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/14",
+				"level": 28,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 110.3,
+				"def": 147.7,
+				"hp": 125,
+				"win": 54.45,
+				"score": 561.4,
+				"roles": {
+					"leads": 59.2,
+					"closers": 51.2,
+					"switches": 73.9,
+					"chargers": 79.1,
+					"attackers": 8.8
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/14",
+				"level": 28,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 110.3,
+				"def": 147.7,
+				"hp": 125,
+				"win": 54.45,
+				"score": 561.4,
+				"roles": {
+					"leads": 59.2,
+					"closers": 51.2,
+					"switches": 73.9,
+					"chargers": 79.1,
+					"attackers": 8.8
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "melmetal",
+			"moveset": [
+				"THUNDER_SHOCK",
+				"DOUBLE_IRON_BASH",
+				"DYNAMIC_PUNCH"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "1/15/14",
+				"level": 15.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 119.4,
+				"def": 107.8,
+				"hp": 146,
+				"win": 56.55,
+				"score": 542.8,
+				"roles": {
+					"leads": 51,
+					"closers": 61.9,
+					"switches": 72.9,
+					"chargers": 80.5,
+					"attackers": 16.4
+				}
+			},
+			"candidate": {
+				"ivs": "1/15/14",
+				"level": 15.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 119.4,
+				"def": 107.8,
+				"hp": 146,
+				"win": 56.55,
+				"score": 542.8,
+				"roles": {
+					"leads": 51,
+					"closers": 61.9,
+					"switches": 72.9,
+					"chargers": 80.5,
+					"attackers": 16.4
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/15/14",
+				"level": 15.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 119.4,
+				"def": 107.8,
+				"hp": 146,
+				"win": 56.55,
+				"score": 542.8,
+				"roles": {
+					"leads": 51,
+					"closers": 61.9,
+					"switches": 72.9,
+					"chargers": 80.5,
+					"attackers": 16.4
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "altaria",
+			"moveset": [
+				"DRAGON_BREATH",
+				"MOONBLAST",
+				"FLAMETHROWER"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/15",
+				"level": 29,
+				"cp": 1497,
+				"statProductRank": 1,
+				"atk": 101.4,
+				"def": 154.7,
+				"hp": 141,
+				"win": 52.72,
+				"score": 537.6,
+				"roles": {
+					"leads": 55,
+					"closers": 55.7,
+					"switches": 69.2,
+					"chargers": 71.8,
+					"attackers": 11.9
+				}
+			},
+			"candidate": {
+				"ivs": "0/14/15",
+				"level": 29,
+				"cp": 1497,
+				"statProductRank": 1,
+				"atk": 101.4,
+				"def": 154.7,
+				"hp": 141,
+				"win": 52.72,
+				"score": 537.6,
+				"roles": {
+					"leads": 55,
+					"closers": 55.7,
+					"switches": 69.2,
+					"chargers": 71.8,
+					"attackers": 11.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/15",
+				"level": 29,
+				"cp": 1497,
+				"statProductRank": 1,
+				"atk": 101.4,
+				"def": 154.7,
+				"hp": 141,
+				"win": 52.72,
+				"score": 537.6,
+				"roles": {
+					"leads": 55,
+					"closers": 55.7,
+					"switches": 69.2,
+					"chargers": 71.8,
+					"attackers": 11.9
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "araquanid",
+			"moveset": [
+				"INFESTATION",
+				"WATER_PULSE",
+				"MIRROR_COAT"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/10/15",
+				"level": 35,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 96,
+				"def": 174.4,
+				"hp": 140,
+				"win": 49.34,
+				"score": 529.8,
+				"roles": {
+					"leads": 45.4,
+					"closers": 58.2,
+					"switches": 60.3,
+					"chargers": 64.3,
+					"attackers": 18.6
+				}
+			},
+			"candidate": {
+				"ivs": "0/10/15",
+				"level": 35,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 96,
+				"def": 174.4,
+				"hp": 140,
+				"win": 49.34,
+				"score": 529.8,
+				"roles": {
+					"leads": 45.4,
+					"closers": 58.2,
+					"switches": 60.3,
+					"chargers": 64.3,
+					"attackers": 18.6
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/10/15",
+				"level": 35,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 96,
+				"def": 174.4,
+				"hp": 140,
+				"win": 49.34,
+				"score": 529.8,
+				"roles": {
+					"leads": 45.4,
+					"closers": 58.2,
+					"switches": 60.3,
+					"chargers": 64.3,
+					"attackers": 18.6
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "marowak_shadow",
+			"moveset": [
+				"MUD_SLAP",
+				"BONE_CLUB",
+				"ROCK_SLIDE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/14",
+				"level": 33.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 108.4,
+				"def": 150.5,
+				"hp": 127,
+				"win": 48.51,
+				"score": 524.3,
+				"roles": {
+					"leads": 42.7,
+					"closers": 52.3,
+					"switches": 58.3,
+					"chargers": 73.2,
+					"attackers": 16
+				}
+			},
+			"candidate": {
+				"ivs": "0/14/14",
+				"level": 33.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 108.4,
+				"def": 150.5,
+				"hp": 127,
+				"win": 48.51,
+				"score": 524.3,
+				"roles": {
+					"leads": 42.7,
+					"closers": 52.3,
+					"switches": 58.3,
+					"chargers": 73.2,
+					"attackers": 16
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/14",
+				"level": 33.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 108.4,
+				"def": 150.5,
+				"hp": 127,
+				"win": 48.51,
+				"score": 524.3,
+				"roles": {
+					"leads": 42.7,
+					"closers": 52.3,
+					"switches": 58.3,
+					"chargers": 73.2,
+					"attackers": 16
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "sableye_shadow",
+			"moveset": [
+				"SHADOW_CLAW",
+				"FOUL_PLAY",
+				"DRAIN_PUNCH"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/15",
+				"level": 49.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 118.1,
+				"def": 126.5,
+				"hp": 127,
+				"win": 50.87,
+				"score": 532,
+				"roles": {
+					"leads": 54.2,
+					"closers": 41.4,
+					"switches": 70.8,
+					"chargers": 71.9,
+					"attackers": 16.1
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/15",
+				"level": 49.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 118.1,
+				"def": 126.5,
+				"hp": 127,
+				"win": 50.87,
+				"score": 532,
+				"roles": {
+					"leads": 54.2,
+					"closers": 41.4,
+					"switches": 70.8,
+					"chargers": 71.9,
+					"attackers": 16.1
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/15",
+				"level": 49.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 118.1,
+				"def": 126.5,
+				"hp": 127,
+				"win": 50.87,
+				"score": 532,
+				"roles": {
+					"leads": 54.2,
+					"closers": 41.4,
+					"switches": 70.8,
+					"chargers": 71.9,
+					"attackers": 16.1
+				}
+			},
+			"gain": 0,
+			"error": 0,
+			"confirmed": false
+		},
+		{
+			"speciesId": "forretress_shadow",
+			"moveset": [
+				"VOLT_SWITCH",
+				"SAND_TOMB",
+				"ROCK_TOMB"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/9/15",
+				"level": 25.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 108.6,
+				"def": 144.4,
+				"hp": 132,
+				"win": 42,
+				"score": 475.6,
+				"roles": {
+					"leads": 54.1,
+					"closers": 44.2,
+					"switches": 51.1,
+					"chargers": 51.1,
+					"attackers": 9.6
+				}
+			},
+			"candidate": {
+				"ivs": "0/10/14",
+				"level": 25.5,
+				"cp": 1500,
+				"statProductRank": 5,
+				"atk": 108.6,
+				"def": 145,
+				"hp": 131,
+				"win": 41.96,
+				"score": 475.9,
+				"roles": {
+					"leads": 52.7,
+					"closers": 44.6,
+					"switches": 51.4,
+					"chargers": 51.4,
+					"attackers": 9.6
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/9/15",
+				"level": 25.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 108.6,
+				"def": 144.4,
+				"hp": 132,
+				"win": 42,
+				"score": 475.6,
+				"roles": {
+					"leads": 54.1,
+					"closers": 44.2,
+					"switches": 51.1,
+					"chargers": 51.1,
+					"attackers": 9.6
+				}
+			},
+			"gain": -0.04,
+			"error": 0.12,
+			"confirmed": false
+		},
+		{
+			"speciesId": "cradily",
+			"moveset": [
+				"INFESTATION",
+				"ROCK_SLIDE",
+				"GRASS_KNOT"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/15",
+				"level": 26,
+				"cp": 1494,
+				"statProductRank": 1,
+				"atk": 103.5,
+				"def": 142.4,
+				"hp": 146,
+				"win": 56.36,
+				"score": 549,
+				"roles": {
+					"leads": 57.3,
+					"closers": 55.5,
+					"switches": 69.7,
+					"chargers": 78.5,
+					"attackers": 20.8
+				}
+			},
+			"candidate": {
+				"ivs": "0/1/15",
+				"level": 27,
+				"cp": 1499,
+				"statProductRank": 45,
+				"atk": 105.5,
+				"def": 135.4,
+				"hp": 149,
+				"win": 56.23,
+				"score": 551,
+				"roles": {
+					"leads": 56.9,
+					"closers": 58.5,
+					"switches": 68.9,
+					"chargers": 78.2,
+					"attackers": 18.7
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/15",
+				"level": 26,
+				"cp": 1494,
+				"statProductRank": 1,
+				"atk": 103.5,
+				"def": 142.4,
+				"hp": 146,
+				"win": 56.36,
+				"score": 549,
+				"roles": {
+					"leads": 57.3,
+					"closers": 55.5,
+					"switches": 69.7,
+					"chargers": 78.5,
+					"attackers": 20.8
+				}
+			},
+			"gain": -0.13,
+			"error": 0.23,
+			"confirmed": false
+		},
+		{
+			"speciesId": "marowak",
+			"moveset": [
+				"MUD_SLAP",
+				"BONE_CLUB",
+				"ROCK_SLIDE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/14",
+				"level": 33.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 108.4,
+				"def": 150.5,
+				"hp": 127,
+				"win": 45.92,
+				"score": 530.3,
+				"roles": {
+					"leads": 51.8,
+					"closers": 44.6,
+					"switches": 55.6,
+					"chargers": 63.6,
+					"attackers": 14
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/15",
+				"level": 33,
+				"cp": 1496,
+				"statProductRank": 2,
+				"atk": 108,
+				"def": 150.7,
+				"hp": 127,
+				"win": 45.77,
+				"score": 529.2,
+				"roles": {
+					"leads": 51.5,
+					"closers": 44.2,
+					"switches": 55.6,
+					"chargers": 63.7,
+					"attackers": 13.9
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/14",
+				"level": 33.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 108.4,
+				"def": 150.5,
+				"hp": 127,
+				"win": 45.92,
+				"score": 530.3,
+				"roles": {
+					"leads": 51.8,
+					"closers": 44.6,
+					"switches": 55.6,
+					"chargers": 63.6,
+					"attackers": 14
+				}
+			},
+			"gain": -0.14,
+			"error": 0.1,
+			"confirmed": false
+		},
+		{
+			"speciesId": "vigoroth",
+			"moveset": [
+				"SCRATCH",
+				"BRICK_BREAK",
+				"ROCK_SLIDE"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "1/15/15",
+				"level": 29,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 115.1,
+				"def": 115.1,
+				"hp": 147,
+				"win": 54.53,
+				"score": 557.9,
+				"roles": {
+					"leads": 59.6,
+					"closers": 42.5,
+					"switches": 80.6,
+					"chargers": 82.8,
+					"attackers": 7.1
+				}
+			},
+			"candidate": {
+				"ivs": "0/12/14",
+				"level": 29.5,
+				"cp": 1498,
+				"statProductRank": 2,
+				"atk": 115.4,
+				"def": 113.9,
+				"hp": 148,
+				"win": 54.32,
+				"score": 558.3,
+				"roles": {
+					"leads": 58.6,
+					"closers": 41.2,
+					"switches": 80.4,
+					"chargers": 83.8,
+					"attackers": 7.5
+				}
+			},
+			"statProduct1": {
+				"ivs": "1/15/15",
+				"level": 29,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 115.1,
+				"def": 115.1,
+				"hp": 147,
+				"win": 54.53,
+				"score": 557.9,
+				"roles": {
+					"leads": 59.6,
+					"closers": 42.5,
+					"switches": 80.6,
+					"chargers": 82.8,
+					"attackers": 7.1
+				}
+			},
+			"gain": -0.22,
+			"error": 0.16,
+			"confirmed": false
+		},
+		{
+			"speciesId": "azumarill",
+			"moveset": [
+				"BUBBLE",
+				"ICE_BEAM",
+				"PLAY_ROUGH"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/15",
+				"level": 45.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 91.6,
+				"def": 136.6,
+				"hp": 196,
+				"win": 50.6,
+				"score": 532.5,
+				"roles": {
+					"leads": 47.1,
+					"closers": 59.7,
+					"switches": 56.7,
+					"chargers": 65.7,
+					"attackers": 23.7
+				}
+			},
+			"candidate": {
+				"ivs": "0/15/12",
+				"level": 46,
+				"cp": 1499,
+				"statProductRank": 3,
+				"atk": 91.9,
+				"def": 137,
+				"hp": 194,
+				"win": 50.38,
+				"score": 533.7,
+				"roles": {
+					"leads": 47.6,
+					"closers": 60.1,
+					"switches": 54.1,
+					"chargers": 65.5,
+					"attackers": 24.5
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/15",
+				"level": 45.5,
+				"cp": 1499,
+				"statProductRank": 1,
+				"atk": 91.6,
+				"def": 136.6,
+				"hp": 196,
+				"win": 50.6,
+				"score": 532.5,
+				"roles": {
+					"leads": 47.1,
+					"closers": 59.7,
+					"switches": 56.7,
+					"chargers": 65.7,
+					"attackers": 23.7
+				}
+			},
+			"gain": -0.23,
+			"error": 0.15,
+			"confirmed": false
+		},
+		{
+			"speciesId": "florges",
+			"moveset": [
+				"FAIRY_WIND",
+				"MOONBLAST",
+				"CHILLING_WATER"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/14/13",
+				"level": 17.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 118.5,
+				"def": 144.2,
+				"hp": 111,
+				"win": 60.26,
+				"score": 564.9,
+				"roles": {
+					"leads": 63.9,
+					"closers": 58.3,
+					"switches": 77.8,
+					"chargers": 81.6,
+					"attackers": 19.7
+				}
+			},
+			"candidate": {
+				"ivs": "1/15/10",
+				"level": 17.5,
+				"cp": 1498,
+				"statProductRank": 18,
+				"atk": 119,
+				"def": 144.7,
+				"hp": 109,
+				"win": 59.99,
+				"score": 563.6,
+				"roles": {
+					"leads": 65.1,
+					"closers": 56.5,
+					"switches": 77.4,
+					"chargers": 80.9,
+					"attackers": 20.1
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/14/13",
+				"level": 17.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 118.5,
+				"def": 144.2,
+				"hp": 111,
+				"win": 60.26,
+				"score": 564.9,
+				"roles": {
+					"leads": 63.9,
+					"closers": 58.3,
+					"switches": 77.8,
+					"chargers": 81.6,
+					"attackers": 19.7
+				}
+			},
+			"gain": -0.27,
+			"error": 0.15,
+			"confirmed": false
+		},
+		{
+			"speciesId": "ninetales_shadow",
+			"moveset": [
+				"EMBER",
+				"WEATHER_BALL_FIRE",
+				"ENERGY_BALL"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/15/15",
+				"level": 25,
+				"cp": 1495,
+				"statProductRank": 1,
+				"atk": 112.9,
+				"def": 136.9,
+				"hp": 128,
+				"win": 47.4,
+				"score": 526.1,
+				"roles": {
+					"leads": 48.1,
+					"closers": 50.9,
+					"switches": 56.9,
+					"chargers": 69.1,
+					"attackers": 12.1
+				}
+			},
+			"candidate": {
+				"ivs": "1/6/15",
+				"level": 25.5,
+				"cp": 1500,
+				"statProductRank": 27,
+				"atk": 114.7,
+				"def": 132.2,
+				"hp": 129,
+				"win": 46.95,
+				"score": 524,
+				"roles": {
+					"leads": 47.4,
+					"closers": 50.8,
+					"switches": 57.6,
+					"chargers": 67.4,
+					"attackers": 11.7
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/15/15",
+				"level": 25,
+				"cp": 1495,
+				"statProductRank": 1,
+				"atk": 112.9,
+				"def": 136.9,
+				"hp": 128,
+				"win": 47.4,
+				"score": 526.1,
+				"roles": {
+					"leads": 48.1,
+					"closers": 50.9,
+					"switches": 56.9,
+					"chargers": 69.1,
+					"attackers": 12.1
+				}
+			},
+			"gain": -0.45,
+			"error": 0.21,
+			"confirmed": false
+		},
+		{
+			"speciesId": "empoleon",
+			"moveset": [
+				"METAL_SOUND",
+				"HYDRO_CANNON",
+				"DRILL_PECK"
+			],
+			"data": "2026-12-24 17:14:30",
+			"spreads": 4096,
+			"champion": {
+				"ivs": "0/13/15",
+				"level": 19.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 123.9,
+				"def": 117.4,
+				"hp": 125,
+				"win": 51.27,
+				"score": 523.9,
+				"roles": {
+					"leads": 50,
+					"closers": 57.6,
+					"switches": 63.4,
+					"chargers": 69.5,
+					"attackers": 15.9
+				}
+			},
+			"candidate": {
+				"ivs": "0/4/14",
+				"level": 20,
+				"cp": 1500,
+				"statProductRank": 17,
+				"atk": 125.5,
+				"def": 113.5,
+				"hp": 126,
+				"win": 50.75,
+				"score": 518.6,
+				"roles": {
+					"leads": 49.4,
+					"closers": 56.9,
+					"switches": 64.8,
+					"chargers": 69.4,
+					"attackers": 13.3
+				}
+			},
+			"statProduct1": {
+				"ivs": "0/13/15",
+				"level": 19.5,
+				"cp": 1500,
+				"statProductRank": 1,
+				"atk": 123.9,
+				"def": 117.4,
+				"hp": 125,
+				"win": 51.27,
+				"score": 523.9,
+				"roles": {
+					"leads": 50,
+					"closers": 57.6,
+					"switches": 63.4,
+					"chargers": 69.5,
+					"attackers": 15.9
+				}
+			},
+			"gain": -0.52,
+			"error": 0.33,
+			"confirmed": false
+		}
+	]
+}
